@@ -5,10 +5,9 @@
 
 - 🎮​ I'm interested in **Game Development and Mobile Programming**
 
-- 📫 How to reach me **rifatyigit_arslan50@hotmail.com**
+- 🔭 Working on academic software projects, mobile apps and indie game concepts
 
-<p align="left">
-</p>
+- 📫 How to reach me **rifatyigit_arslan50@hotmail.com**
 
 <p align="middle"> <img src="https://img.icons8.com/?size=100&id=5RSNkT2QWYy3&format=png&color=000000" width="50" height="50"/> <img src="https://img.icons8.com/?size=100&id=NDfYUVJQNWOx&format=png&color=000000" width="50" height="50"/> <img src="https://img.icons8.com/?size=100&id=71pVOXJy91Oh&format=png&color=000000" width="50" height="50"/> <img src="https://img.icons8.com/?size=100&id=uJP6M6Qi3A6T&format=png&color=000000" width="50" height="50"/> </p>
 
